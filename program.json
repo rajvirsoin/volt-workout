@@ -1,0 +1,504 @@
+{
+ "client": "Rajvir Soin",
+ "order": [
+  "Lower 1",
+  "Upper",
+  "Chest & back",
+  "Lower 2",
+  "Delts & arms"
+ ],
+ "weekday_map": {
+  "1": "Lower 1",
+  "2": "Upper",
+  "3": "Rest",
+  "4": "Chest & back",
+  "5": "Lower 2",
+  "6": "Delts & arms",
+  "0": "Rest"
+ },
+ "days": {
+  "Lower 1": {
+   "warmup": [
+    {
+     "name": "Side lying pevlic decompression",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Put something under your head to rest it on",
+     "link": "https://www.youtube.com/watch?v=GvvghEqTm-U"
+    },
+    {
+     "name": "Hook lying bridge",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Make ramp like in video",
+     "link": "https://www.youtube.com/watch?v=Txe_lbV1fSw"
+    },
+    {
+     "name": "Heel elevated toe touch",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Make ramp like in video",
+     "link": "https://www.youtube.com/watch?v=gVNIiMrbGZo"
+    },
+    {
+     "name": "Heel elevated RDL",
+     "sets": "1-2",
+     "dose": "10-12",
+     "notes": "Make ramp like in video",
+     "link": "https://youtube.com/shorts/pZSznKpfQN4?si=Pti5aZKW8chgpOKV"
+    }
+   ],
+   "exercises": [
+    {
+     "name": "Cable crunches",
+     "cues": "Kneeling position. Grip a rope attatchment or something similar. Keep hips in place while allowing the weight to pull ribcage up, take a deep inhale- try to move through your spine as much as possible. Then crunch down hard with an exhale into a C position. Hips should not move.",
+     "link": "https://youtube.com/shorts/EeI9bJ1FCeE?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Lying hamstring curl",
+     "cues": "Lie down on your front. Crunch down on abs to get ribcage down. Grip the handles and pull down slightly to create tension in the lats. Flex glutes slightly. Line up knee with fulcrum of the machine. Knees facing down. Think of dragging heels up till peak contraction.",
+     "link": "",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "cues": "Knee in line with fulcrum of machine. Put a mat on the foot pad if not enough ROM. Ribcage down. Pull yourslef down into the seat using the handles. Inhale on eccentric, exhale on concentric. Control change in direction. Knees facing forward throughout.",
+     "link": "https://youtube.com/shorts/akS2cKRQvVA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Hack squat",
+     "cues": "Feet at hip width or just wider. Feet slightly rotated out. RIbcage down. Brace core and pinch armpits before lift off. Inhale on eccentric (way down) exhale on concentric (way up). Ensure full foot pressure. Go to max ROM - depends on machine but try get below parallel - hamstring to calve. Do not biunce out the bottom, control change in direction.",
+     "link": "",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "ADductor machine",
+     "cues": "Feet in the same line as hips from front view, knees at same level as hips. Drive inwards from the knees.",
+     "link": "https://youtube.com/shorts/CJwPtU5pbYA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Leg press calve press",
+     "cues": "Use pin loaded leg press. Soft knees. Grip handles and pull yourself down into seat. All the met heads (knuckles) of the foot should be in contact with the foot plate. Shift pressure onto the big toe met head on the way down and shift it to the pinky toe met head on the way up. Shifting pressure does NOT mean the other side lifts off.",
+     "link": "https://youtube.com/shorts/PIiBALR0JYQ?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    }
+   ]
+  },
+  "Upper": {
+   "warmup": [
+    {
+     "name": "Side lying ribcage decompression",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Put something under your head to rest it on",
+     "link": "https://www.instagram.com/reel/CwQKnqas2aa/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+    },
+    {
+     "name": "Anterior ribcage decompression",
+     "sets": "1-2",
+     "dose": "4 cycles",
+     "notes": "",
+     "link": "https://youtu.be/j7owq4lzqjY?si=smup6XUIw9OYtB-k"
+    },
+    {
+     "name": "Thread the needle",
+     "sets": "1-2",
+     "dose": "8-10",
+     "notes": "",
+     "link": "https://www.youtube.com/watch?v=5vdf_QRSqtc"
+    },
+    {
+     "name": "Single arm pullover",
+     "sets": "1-2",
+     "dose": "10-12",
+     "notes": "",
+     "link": "https://www.youtube.com/watch?v=iyJ15x6yMEw"
+    }
+   ],
+   "exercises": [
+    {
+     "name": "DB lateral raise",
+     "cues": "Chest proud, ribcage down, upper arm slightly internally rotated such that elbow crease is facing slightly inward. Raise the dumbbells out at a 30-45 degree angle inward from straight out. Think about driving dumbells OUT then UP.",
+     "link": "https://youtube.com/shorts/9ivcCqOTYp4?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Machine shoulder press - neutral grip",
+     "cues": "Chest proud, shoulder blades depressed, feet planted, elbows under wrists. Press in line with machine path. Keep elbows under wrists.",
+     "link": "https://youtube.com/shorts/_ZPmo_mg1gg?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "DB low incline press",
+     "cues": "Chest proud, shoulder blades depressed, feet planted, elbows under wrists. DBs should stay above elbow.",
+     "link": "https://youtube.com/shorts/M86XL-Fkb3M?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Barbell bent over row - pronated",
+     "cues": "Feet hip width apart, chest proud, brace core, pinch armpits to get tension in lats. Hinge forward till almost parallel to floor. Using overhand grip and row to belly button or slightly above.",
+     "link": "https://youtube.com/shorts/iXTmGFJv-Y0?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Wide grip pulldown",
+     "cues": "Chest proud, grip width above elbows in the shortened position. Elbows move DOWN not back. Try remain in the frontal plane (side of the body) as much as possible.",
+     "link": "https://youtube.com/shorts/DUyrp6_mR3w?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Cable SA overhead tricep extension",
+     "cues": "Cable at hip height. Use a cuff, D handle, or just grip the cable. Pull the cable overhead. Chest proud, shoulder blade depressed. Allow the weight to pull your upper arm overhead. Keep upper arm in place and extend the elbow. Pause in the stretch for 1 second.",
+     "link": "https://youtube.com/shorts/M7kjWlOCOLA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "DB extension curl",
+     "cues": "Sit on an inclined bench, one setting away from vertical. Allow DBs to pull upper arm behind shoulder. Keep chest proud. Do NOT move upper arm during any rep. Think forearm to bicep. No swinging.",
+     "link": "https://youtube.com/shorts/XST-2L8qklY?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "10-12"
+     ]
+    }
+   ]
+  },
+  "Chest & back": {
+   "warmup": [
+    {
+     "name": "Side lying ribcage decompression",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Put something under your head to rest it on",
+     "link": "https://www.instagram.com/reel/CwQKnqas2aa/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+    },
+    {
+     "name": "Anterior ribcage decompression",
+     "sets": "1-2",
+     "dose": "4 cycles",
+     "notes": "",
+     "link": "https://youtu.be/j7owq4lzqjY?si=smup6XUIw9OYtB-k"
+    },
+    {
+     "name": "45deg side bend",
+     "sets": "1-2",
+     "dose": "6-8",
+     "notes": "",
+     "link": "https://youtu.be/2sZu5g4s3BM?si=rgM9l-WXgqZxexvk"
+    },
+    {
+     "name": "Single arm pullover",
+     "sets": "1-2",
+     "dose": "10-12",
+     "notes": "",
+     "link": "https://www.youtube.com/watch?v=iyJ15x6yMEw"
+    }
+   ],
+   "exercises": [
+    {
+     "name": "Neutral grip pulldown",
+     "cues": "Chest proud. think tall spine. Ribcage down. Lean back slightly. Entire shoulder girdle depressed. Drive elbow upward in line with cable and let shoulder blade move forward into fully stretched position. Initiate contraction by driving elbow down to hip, moving shoulder blade back and down. Upper arm should be in line with torso in the shortened position.",
+     "link": "https://youtube.com/shorts/QV3VAaC-KQI?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    },
+    {
+     "name": "DB chest supported upper back row",
+     "cues": "Chest proud, tall spine. Brace upper abdoment, lower chest on chest pad. Let weight pull shoulder blades into protraction. Drive elbows back keeping them flared and drive shoulder blades into full retraction.",
+     "link": "https://youtube.com/shorts/gkzVaLcoTJI?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Assited pull up",
+     "cues": "Chest proud, grip width above elbows in the shortened position. Elbows move DOWN not back. Try remain in the frontal plane (side of the body) as much as possible.",
+     "link": "https://youtube.com/shorts/fszJnNSAEow?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Pec dec",
+     "cues": "Sit tall, chest up, shoulder blades depressed, elbows face back, feet planted. Full hand pressure. Drive bicep into side of chest.",
+     "link": "https://youtube.com/shorts/5WwR2C4VuQQ?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-15",
+      "10-15"
+     ]
+    },
+    {
+     "name": "Smith machine low incline press",
+     "cues": "Bench at about a 30 degree angle. Chest proud, shoulder blades depressed, feet planted, elbows under wrists. Press in line with machine path.",
+     "link": "https://youtube.com/shorts/VwLXEZeONjA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Cable SA tricep extension",
+     "cues": "Cable at the top. Use a cuff, D handle, or just grip the cable. Chest proud, Shoulder blade depressed. Bodyweight on the working side. Keep lebow inline with shoulder or just behind. DO NOT move upper arm during reps. Extend at the elbow maintaining upper arm position through out.",
+     "link": "https://youtube.com/shorts/zbjrS3wdlAE?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    },
+    {
+     "name": "DB preacher curl",
+     "cues": "Brace upper arm on a bench. Tricep should be fully in contact. Drive shoulder forward and drive elbow down into the bench as you curl up. Slight wrist extension. Do not shrug while curling. Control change in direction.",
+     "link": "https://youtube.com/shorts/Gl9l9a8eNLI?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    }
+   ]
+  },
+  "Lower 2": {
+   "warmup": [
+    {
+     "name": "Side lying pevlic decompression",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Put something under your head to rest it on",
+     "link": "https://www.youtube.com/watch?v=GvvghEqTm-U"
+    },
+    {
+     "name": "Hook lying bridge",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Make ramp like in video",
+     "link": "https://www.youtube.com/watch?v=Txe_lbV1fSw"
+    },
+    {
+     "name": "Heel elevated toe touch",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Make ramp like in video",
+     "link": "https://www.youtube.com/watch?v=gVNIiMrbGZo"
+    },
+    {
+     "name": "Heel elevated RDL",
+     "sets": "1-2",
+     "dose": "10-12",
+     "notes": "Make ramp like in video",
+     "link": "https://youtube.com/shorts/pZSznKpfQN4?si=Pti5aZKW8chgpOKV"
+    }
+   ],
+   "exercises": [
+    {
+     "name": "Lying hamstring curl",
+     "cues": "Lie down on your front. Crunch down on abs to get ribcage down. Grip the handles and pull down slightly to create tension in the lats. Flex glutes slightly. Line up knee with fulcrum of the machine. Knees facing down. Think of dragging heels up till peak contraction.",
+     "link": "",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Machine hip thrust",
+     "cues": "Knees directly over ankles in bottom of movement. Crunch down on abs HARD. Keep ribcage down. Think of pushing bottom of glutes through. Full foot pressure through out. If knees travel back, move feet closer.",
+     "link": "https://youtube.com/shorts/u7kCwiHFHjg?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "cues": "Knee in line with fulcrum of machine. Put a mat on the foot pad if not enough ROM. Ribcage down. Pull yourslef down into the seat using the handles. Inhale on eccentric, exhale on concentric. Control change in direction. Knees facing forward throughout.",
+     "link": "https://youtube.com/shorts/akS2cKRQvVA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Plate loaded leg press",
+     "cues": "Feet at hip width or just wider. Feet slightly rotated out. RIbcage down. Brace core and pinch armpits before lift off. Inhale on eccentric (way down) exhale on concentric (way up). Ensure full foot pressure. Go to max ROM - depends on machine but try get below parallel - hamstring to calve. Do not biunce out the bottom, control change in direction.",
+     "link": "",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "ADductor machine",
+     "cues": "Feet in the same line as hips from front view, knees at same level as hips. Drive inwards from the knees.",
+     "link": "https://youtube.com/shorts/CJwPtU5pbYA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "10-12"
+     ]
+    },
+    {
+     "name": "Leg press calve press",
+     "cues": "Use pin loaded leg press. Soft knees. Grip handles and pull yourself down into seat. All the met heads (knuckles) of the foot should be in contact with the foot plate. Shift pressure onto the big toe met head on the way down and shift it to the pinky toe met head on the way up. Shifting pressure does NOT mean the other side lifts off.",
+     "link": "https://youtube.com/shorts/PIiBALR0JYQ?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Cable crunches",
+     "cues": "Kneeling position. Grip a rope attatchment or something similar. Keep hips in place while allowing the weight to pull ribcage up, take a deep inhale- try to move through your spine as much as possible. Then crunch down hard with an exhale into a C position. Hips should not move.",
+     "link": "https://youtube.com/shorts/EeI9bJ1FCeE?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    }
+   ]
+  },
+  "Delts & arms": {
+   "warmup": [
+    {
+     "name": "Side lying ribcage decompression",
+     "sets": "1-2",
+     "dose": "6 breaths",
+     "notes": "Put something under your head to rest it on",
+     "link": "https://www.instagram.com/reel/CwQKnqas2aa/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA=="
+    },
+    {
+     "name": "Thread the needle",
+     "sets": "1-2",
+     "dose": "8-10",
+     "notes": "",
+     "link": "https://www.youtube.com/watch?v=5vdf_QRSqtc"
+    },
+    {
+     "name": "Single arm pullover",
+     "sets": "1-2",
+     "dose": "10-12",
+     "notes": "",
+     "link": "https://www.youtube.com/watch?v=iyJ15x6yMEw"
+    }
+   ],
+   "exercises": [
+    {
+     "name": "High cable curl",
+     "cues": "Cable height at the top. Grab D handle and step back. Keep arm in line with cable. Drive elbow out and curl. Do not move upper arm during set.",
+     "link": "https://youtube.com/shorts/5a8S_Awk5uA?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-15",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Cable straight bar extension",
+     "cues": "Cable at the top. Use a straight bar attatchment. Elbows slightly infront of the shoulder throughout the set. Chest proud, shoulder blades depressed. Elbows tucked.",
+     "link": "",
+     "intensifier": "",
+     "sets": [
+      "10-15",
+      "8-10"
+     ]
+    },
+    {
+     "name": "DB lateral raise",
+     "cues": "Chest proud, ribcage down, upper arm slightly internally rotated such that elbow crease is facing slightly inward. Raise the dumbbells out at a 30-45 degree angle inward from straight out. Think about driving dumbells OUT then UP.",
+     "link": "https://youtube.com/shorts/9ivcCqOTYp4?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    },
+    {
+     "name": "DB hammer curl",
+     "cues": "DB in each hand. Wrist in neutral position. Drive elbow forward slightly on each rep and do NOT let it travel back during the rep. No swinging.",
+     "link": "https://youtube.com/shorts/3K83AC-gNPo?feature=share",
+     "intensifier": "",
+     "sets": [
+      "8-10",
+      "8-10"
+     ]
+    },
+    {
+     "name": "Reverse pec dec",
+     "cues": "Sit tall, chest up. Push shoulders forward. Internally rotate upper arm. Drive knuckles forward and out. ROM will be shorter than you think.",
+     "link": "https://youtube.com/shorts/vpEl2IK9ZJM?feature=share",
+     "intensifier": "",
+     "sets": [
+      "10-12",
+      "8-10"
+     ]
+    }
+   ]
+  }
+ }
+}
