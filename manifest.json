@@ -1,13 +1,14 @@
 {
-  "name": "VOLT — Training",
-  "short_name": "VOLT",
-  "description": "Rajvir's workout program, logged set by set.",
+  "name": "Limitless — Training",
+  "short_name": "Limitless",
+  "description": "Rajvir's Limitless training program, logged set by set.",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0c0d0f",
-  "theme_color": "#0c0d0f",
+  "background_color": "#0b0910",
+  "theme_color": "#0b0910",
   "icons": [
-    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

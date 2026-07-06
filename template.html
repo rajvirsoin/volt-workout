@@ -1,22 +1,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
-<meta name="theme-color" content="#0c0d0f">
+<meta name="theme-color" content="#0b0910">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>VOLT — Training</title>
+<meta name="apple-mobile-web-app-title" content="Limitless">
+<title>Limitless — Training</title>
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" href="./icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="./icon.svg">
+<link rel="icon" href="./icon.png" type="image/png">
+<link rel="apple-touch-icon" href="./icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Azeret+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0c0d0f; --surface:#15171b; --surface2:#1c1f25; --surface3:#23272e;
-  --line:rgba(255,255,255,.075); --line2:rgba(255,255,255,.14);
-  --text:#f3f4f6; --muted:#878d97; --faint:#565c66;
-  --volt:#d6ff3d; --volt-deep:#a8d400; --volt-ink:#131700;
-  --warm:#ff6a3d; --cool:#43e0c8;
+  --bg:#0b0910; --surface:#161320; --surface2:#1d1830; --surface3:#26203c;
+  --line:rgba(180,150,235,.10); --line2:rgba(180,150,235,.20);
+  --text:#f2eef8; --muted:#9a90ad; --faint:#615873;
+  --volt:#8a24d6; --volt-deep:#6414a8; --volt-ink:#ffffff;
+  --hi:#c150e0; --warm:#ff6a3d; --cool:#b98cf0;
   --disp:"Bricolage Grotesque",sans-serif;
   --body:"Instrument Sans",sans-serif;
   --mono:"Azeret Mono",ui-monospace,monospace;
@@ -29,8 +30,8 @@ body{
   font-size:16px; line-height:1.5; overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
   background-image:
-    radial-gradient(120% 60% at 85% -8%, rgba(214,255,61,.10), transparent 60%),
-    radial-gradient(90% 50% at -10% 8%, rgba(67,224,200,.06), transparent 55%);
+    radial-gradient(120% 60% at 85% -8%, rgba(138,36,214,.10), transparent 60%),
+    radial-gradient(90% 50% at -10% 8%, rgba(185,140,240,.06), transparent 55%);
   background-attachment:fixed;
 }
 button{font-family:inherit;color:inherit;border:none;background:none;cursor:pointer}
@@ -45,16 +46,15 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;font-weight:600;
   letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--surface2);
   border:1px solid var(--line);color:var(--muted)}
-.chip.volt{background:rgba(214,255,61,.12);border-color:rgba(214,255,61,.3);color:var(--volt)}
+.chip.volt{background:rgba(138,36,214,.12);border-color:rgba(138,36,214,.3);color:var(--volt)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
 .hidden{display:none!important}
 
 /* ---------- top bar ---------- */
 .topbar{display:flex;align-items:center;justify-content:space-between;padding:22px 0 10px;position:relative;z-index:3}
 .brand{display:flex;align-items:center;gap:9px}
-.mark{width:30px;height:30px;border-radius:9px;background:var(--volt);position:relative;box-shadow:0 0 22px rgba(214,255,61,.4)}
-.mark::before{content:"";position:absolute;inset:8px 12px;background:var(--volt-ink);clip-path:polygon(60% 0,100% 0,40% 100%,0 100%,60% 45%,35% 45%)}
-.brand b{font-family:var(--disp);font-weight:800;font-size:18px;letter-spacing:.02em}
+.mark{width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(138,36,214,.55))}
+.brand b{font-family:var(--disp);font-weight:800;font-size:17px;letter-spacing:.14em}
 .iconbtn{width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--line);
   display:grid;place-items:center;color:var(--muted);transition:transform .15s,border-color .2s}
 .iconbtn:active{transform:scale(.92)}
@@ -62,10 +62,10 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 
 /* ---------- morning banner ---------- */
 .morning{margin:6px 0 4px;padding:14px 16px;border-radius:16px;position:relative;overflow:hidden;
-  background:linear-gradient(100deg,rgba(214,255,61,.16),rgba(214,255,61,.03));border:1px solid rgba(214,255,61,.22);
+  background:linear-gradient(100deg,rgba(138,36,214,.16),rgba(138,36,214,.03));border:1px solid rgba(138,36,214,.22);
   display:flex;align-items:center;gap:13px;animation:fadeUp .6s both}
-.morning .sun{font-size:22px;filter:drop-shadow(0 0 10px rgba(214,255,61,.5))}
-.morning p{margin:0;font-size:13.5px;color:#e9eecb}
+.morning .sun{font-size:22px;filter:drop-shadow(0 0 10px rgba(138,36,214,.5))}
+.morning p{margin:0;font-size:13.5px;color:#e8dff7}
 .morning p b{color:var(--volt);font-weight:600}
 
 /* ---------- HOME ---------- */
@@ -76,8 +76,8 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
   box-shadow:0 30px 60px -30px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.05);animation:fadeUp .7s .05s both}
 .today-card.rest{background:linear-gradient(165deg,#16181c,#0e0f12)}
 .today-card .glow{position:absolute;width:230px;height:230px;right:-70px;top:-90px;border-radius:50%;
-  background:radial-gradient(circle,rgba(214,255,61,.5),transparent 65%);filter:blur(20px);opacity:.55}
-.today-card.rest .glow{background:radial-gradient(circle,rgba(67,224,200,.35),transparent 65%);opacity:.4}
+  background:radial-gradient(circle,rgba(138,36,214,.5),transparent 65%);filter:blur(20px);opacity:.55}
+.today-card.rest .glow{background:radial-gradient(circle,rgba(185,140,240,.35),transparent 65%);opacity:.4}
 .tc-label{position:relative;z-index:1}
 .tc-day{position:relative;z-index:1;font-family:var(--disp);font-weight:800;font-size:clamp(52px,17vw,74px);
   letter-spacing:-.03em;line-height:.86;margin:10px 0 4px;text-transform:uppercase}
@@ -87,7 +87,7 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .tc-cta{position:relative;z-index:1;margin-top:22px;width:100%;padding:17px;border-radius:15px;background:var(--volt);
   color:var(--volt-ink);font-family:var(--disp);font-weight:800;font-size:17px;letter-spacing:.01em;text-transform:uppercase;
   display:flex;align-items:center;justify-content:center;gap:9px;transition:transform .14s,box-shadow .2s;
-  box-shadow:0 12px 28px -10px rgba(214,255,61,.6)}
+  box-shadow:0 12px 28px -10px rgba(138,36,214,.6)}
 .tc-cta:active{transform:scale(.975)}
 .tc-cta.ghost{background:transparent;color:var(--text);border:1px solid var(--line2);box-shadow:none}
 .tc-cta svg{width:19px;height:19px;flex-shrink:0}
@@ -134,7 +134,7 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .progbar{height:5px;border-radius:99px;background:var(--surface3);overflow:hidden;margin:4px 0 20px}
 .progbar>i{display:block;height:100%;background:var(--volt);border-radius:99px;transition:width .45s cubic-bezier(.2,.9,.2,1);
-  box-shadow:0 0 12px rgba(214,255,61,.6)}
+  box-shadow:0 0 12px rgba(138,36,214,.6)}
 
 /* ---------- WARMUP ---------- */
 .wu-intro{margin-bottom:18px}
@@ -161,10 +161,10 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .videohero{position:relative;border-radius:18px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line2);
   background:linear-gradient(135deg,#1e2228,#141619);aspect-ratio:16/8.4;display:flex;align-items:center;justify-content:center;
   animation:fadeUp .5s both}
-.videohero .vglow{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(214,255,61,.14),transparent 60%)}
+.videohero .vglow{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(138,36,214,.14),transparent 60%)}
 .videohero .bigplay{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:9px;color:var(--text)}
 .videohero .bigplay .ring{width:58px;height:58px;border-radius:50%;background:var(--volt);display:grid;place-items:center;
-  box-shadow:0 10px 30px -6px rgba(214,255,61,.55);transition:transform .16s}
+  box-shadow:0 10px 30px -6px rgba(138,36,214,.55);transition:transform .16s}
 .videohero:active .bigplay .ring{transform:scale(.9)}
 .videohero .bigplay .ring svg{width:22px;height:22px;margin-left:3px;color:var(--volt-ink)}
 .videohero .bigplay span{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
@@ -187,11 +187,11 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .set-top .sn{font-family:var(--disp);font-weight:800;font-size:20px;letter-spacing:.01em;text-transform:uppercase}
 .set-top .sn em{color:var(--faint);font-style:normal}
 .set-top .tgt{font-family:var(--mono);font-size:11px;color:var(--volt);letter-spacing:.06em;
-  background:rgba(214,255,61,.1);border:1px solid rgba(214,255,61,.25);padding:6px 11px;border-radius:999px}
+  background:rgba(138,36,214,.1);border:1px solid rgba(138,36,214,.25);padding:6px 11px;border-radius:999px}
 .set-dots{display:flex;gap:6px;margin-bottom:20px}
 .set-dots i{height:6px;flex:1;border-radius:99px;background:var(--surface3);transition:background .3s}
 .set-dots i.done{background:var(--volt-deep)}
-.set-dots i.cur{background:var(--volt);box-shadow:0 0 10px rgba(214,255,61,.6)}
+.set-dots i.cur{background:var(--volt);box-shadow:0 0 10px rgba(138,36,214,.6)}
 
 .inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .field{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px 10px 14px;text-align:center}
@@ -211,17 +211,34 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .logbtn{margin-top:18px;width:100%;padding:17px;border-radius:15px;background:var(--volt);color:var(--volt-ink);
   font-family:var(--disp);font-weight:800;font-size:17px;letter-spacing:.02em;text-transform:uppercase;
   display:flex;align-items:center;justify-content:center;gap:9px;transition:transform .14s,box-shadow .2s;
-  box-shadow:0 14px 30px -12px rgba(214,255,61,.6)}
+  box-shadow:0 14px 30px -12px rgba(138,36,214,.6)}
 .logbtn:active{transform:scale(.975)}
 .logbtn svg{width:18px;height:18px}
 
 /* logged sets recap */
 .recap{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.recap .rh{display:flex;align-items:center;justify-content:space-between;margin:0 2px 2px}
+.recap .rh .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint)}
+.recap .rh .hint{font-family:var(--mono);font-size:10px;letter-spacing:.06em;color:var(--muted);display:flex;align-items:center;gap:5px}
+.recap .rh .hint svg{width:12px;height:12px;color:var(--hi)}
 .recap .rr{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;background:var(--surface);
-  border:1px solid var(--line);animation:fadeUp .4s both}
+  border:1px solid var(--line);animation:fadeUp .4s both;width:100%;text-align:left;font:inherit;color:inherit;
+  transition:transform .12s,border-color .2s,background .2s}
+.recap .rr:active{transform:scale(.98);border-color:var(--line2);background:var(--surface2)}
 .recap .rr .rk{font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.1em;text-transform:uppercase}
 .recap .rr .rv{margin-left:auto;font-family:var(--mono);font-weight:700;font-size:15px;color:var(--volt)}
-.recap .rr .rc{width:20px;height:20px;border-radius:50%;background:var(--volt);display:grid;place-items:center;color:var(--volt-ink);font-size:11px}
+.recap .rr .rc{width:26px;height:26px;border-radius:8px;background:var(--surface3);border:1px solid var(--line2);
+  display:grid;place-items:center;color:var(--hi)}
+.recap .rr .rc svg{width:13px;height:13px}
+.finishline{margin-top:14px;width:100%;padding:15px;border-radius:14px;background:var(--surface2);border:1px solid var(--line2);
+  font-family:var(--disp);font-weight:800;font-size:15px;letter-spacing:.02em;text-transform:uppercase;color:var(--text);
+  display:flex;align-items:center;justify-content:center;gap:9px;transition:transform .14s}
+.finishline:active{transform:scale(.98)}
+.finishline svg{width:17px;height:17px;flex-shrink:0}
+.editflag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--hi);background:rgba(193,80,224,.12);border:1px solid rgba(193,80,224,.3);
+  padding:5px 10px;border-radius:999px;margin-bottom:12px}
+.editflag svg{width:12px;height:12px}
 
 .watchchip{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;
   display:flex;align-items:center;gap:9px;padding:12px 18px;border-radius:999px;background:rgba(28,31,37,.9);
@@ -271,14 +288,16 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 /* ---------- DONE ---------- */
 .done-wrap{text-align:center;padding:40px 0 20px;animation:fadeUp .6s both}
 .done-badge{width:96px;height:96px;border-radius:50%;margin:0 auto 24px;background:var(--volt);display:grid;place-items:center;
-  box-shadow:0 0 60px rgba(214,255,61,.5);animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
+  box-shadow:0 0 60px rgba(138,36,214,.5);animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}
 .done-badge svg{width:44px;height:44px;color:var(--volt-ink)}
 .done-wrap h2{font-family:var(--disp);font-weight:800;font-size:40px;letter-spacing:-.02em;margin:0 0 8px;text-transform:uppercase}
 .done-wrap .ds{color:var(--muted);font-size:14px;margin:0 0 30px}
 .done-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:28px}
 .done-stats .stat .n{color:var(--volt)}
 .done-cta{width:100%;padding:17px;border-radius:15px;background:var(--surface2);border:1px solid var(--line2);
-  font-family:var(--disp);font-weight:800;font-size:16px;letter-spacing:.02em;text-transform:uppercase;color:var(--text)}
+  font-family:var(--disp);font-weight:800;font-size:16px;letter-spacing:.02em;text-transform:uppercase;color:var(--text);
+  display:flex;align-items:center;justify-content:center;gap:9px}
+.done-cta svg{width:16px;height:16px;flex-shrink:0;color:var(--hi)}
 .done-cta:active{transform:scale(.98)}
 
 /* toast */
@@ -349,6 +368,9 @@ const I = {
   chevR:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
   book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h9v16H6a2 2 0 0 0-2 2z"/><path d="M15 3h3a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2h-3"/></svg>',
   history:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 8v4l3 2"/></svg>',
+  list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',
+  pencil:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
+  flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 0 1 2-2h10l-2 4 2 4H7"/></svg>',
 };
 
 /* ---------------- render root ---------------- */
@@ -419,7 +441,7 @@ function viewHome(){
 
   render(`
     <div class="topbar">
-      <div class="brand"><div class="mark"></div><b>VOLT</b></div>
+      <div class="brand"><img class="mark" src="./logo-mark.png" alt="Limitless"><b>LIMITLESS</b></div>
       <button class="iconbtn" onclick="viewHistory()">${I.history}</button>
     </div>
     ${isMorning && training && !doneToday ? `<div class="morning">
@@ -510,10 +532,11 @@ function persist(){
 }
 
 /* ---------------- WARMUP ---------------- */
-function sessionHeader(kicker, title, pct){
+function sessionHeader(kicker, title, pct, showJump){
   return `<div class="shead">
     <button class="back" onclick="confirmExit()">${I.back}</button>
     <div class="t"><div class="k">${kicker}</div><div class="d">${title}</div></div>
+    ${showJump!==false?`<button class="back" onclick="openJump()" aria-label="Jump to exercise">${I.list}</button>`:''}
   </div>
   <div class="progbar"><i style="width:${pct}%"></i></div>`;
 }
@@ -530,7 +553,7 @@ function viewWarmup(){
       ${x.link?`<button class="playbtn" onclick="openVideo('${esc(x.link)}','${esc(x.name.trim())}')">${I.play}</button>`:''}
     </div>`).join('');
   render(`
-    ${sessionHeader('Warm-up','&nbsp;'+session.day, 4)}
+    ${sessionHeader('Warm-up','&nbsp;'+session.day, 4, false)}
     <div class="wu-intro">
       <span class="eyebrow" style="color:var(--cool)">Prime the body</span>
       <h2>Warm-up</h2>
@@ -556,17 +579,32 @@ function viewExercise(askVideo){
   const target = ex.sets[si] || repRangeOf(ex);
   const last = lastFor(ex.name, si);
 
-  // pre-fill: last time for this set, else previous set this session, else blank
+  // if this set is already logged, we're EDITING it → prefill its actual values
+  const existing = session.logs.find(l=>l.ex===ex.name && l.set===si);
+  const editing = !!existing;
+  const moreEx = session.exIndex+1 < session.exercises.length;
+  const done = allLogged();
   let preW='', preR='';
-  const thisSessionPrev = [...session.logs].reverse().find(l=>l.ex===ex.name);
-  if(last){ preW=last.weight; preR=''; }
-  if(thisSessionPrev && thisSessionPrev.weight!==''){ preW=thisSessionPrev.weight; }
+  if(editing){ preW=existing.weight; preR=existing.reps; }
+  else {
+    const thisSessionPrev = [...session.logs].reverse().find(l=>l.ex===ex.name);
+    if(last) preW=last.weight;
+    if(thisSessionPrev && thisSessionPrev.weight!=='') preW=thisSessionPrev.weight;
+  }
 
-  const dots = ex.sets.map((_,k)=>`<i class="${k<si?'done':k===si?'cur':''}"></i>`).join('');
-  const recap = session.logs.filter(l=>l.ex===ex.name).map(l=>`
-    <div class="rr"><span class="rk">Set ${l.set+1}</span>
+  const loggedDone = new Set(session.logs.filter(l=>l.ex===ex.name).map(l=>l.set));
+  const dots = ex.sets.map((_,k)=>`<i class="${k===si?'cur':loggedDone.has(k)?'done':''}"></i>`).join('');
+  const loggedHere = session.logs.filter(l=>l.ex===ex.name).sort((a,b)=>a.set-b.set);
+  const recap = loggedHere.map(l=>`
+    <button class="rr" onclick="gotoSet(${l.set})">
+      <span class="rk">Set ${l.set+1}${l.set===si?' · editing':''}</span>
       <span class="rv">${l.weight||'–'}${l.weight?'kg':''} × ${l.reps||'–'}</span>
-      <span class="rc">${I.check}</span></div>`).join('');
+      <span class="rc">${I.pencil}</span></button>`).join('');
+  const recapBlock = loggedHere.length? `<div class="recap">
+      <div class="rh"><span class="k">Logged sets</span><span class="hint">${I.pencil} tap to edit</span></div>
+      ${recap}
+      ${done?`<button class="finishline" onclick="viewDone()">${I.flag} Finish session</button>`:''}
+    </div>`:'';
 
   const vid = ex.link ? `
     <div class="videohero" onclick="openVideo('${esc(ex.link)}','${esc(ex.name.trim())}')">
@@ -577,7 +615,7 @@ function viewExercise(askVideo){
 
   render(`
     ${sessionHeader('Exercise '+(session.exIndex+1)+' / '+session.exercises.length, '&nbsp;'+session.day, pct)}
-    <span class="eyebrow" style="color:var(--volt)">${ex.intensifier?('Intensifier · '+ex.intensifier):('Set '+(si+1)+' of '+nSets)}</span>
+    <span class="eyebrow" style="color:var(--volt)">${editing?('Editing · set '+(si+1)+' of '+nSets):(ex.intensifier?('Intensifier · '+ex.intensifier):('Set '+(si+1)+' of '+nSets))}</span>
     <div class="ex-name">${ex.name.trim()}</div>
     <div class="ex-tags">
       <span class="chip volt">${nSets} sets</span>
@@ -589,7 +627,7 @@ function viewExercise(askVideo){
 
     <div class="setcard">
       <div class="set-top">
-        <div class="sn">Set <em>${si+1}/${nSets}</em></div>
+        <div class="sn">${editing?'Edit set':'Set'} <em>${si+1}/${nSets}</em></div>
         <div class="tgt">Goal ${target}</div>
       </div>
       <div class="set-dots">${dots}</div>
@@ -613,11 +651,12 @@ function viewExercise(askVideo){
           <div class="unit">reps</div>
         </div>
       </div>
-      ${last?`<div class="lasttime">Last time: <b>${last.weight}kg × ${last.reps}</b> — beat it 🎯</div>`
+      ${editing?`<div class="lasttime"><b style="color:var(--hi)">Fixing a logged set</b> — update the numbers and save</div>`
+             :last?`<div class="lasttime">Last time: <b>${last.weight}kg × ${last.reps}</b> — beat it 🎯</div>`
              :`<div class="lasttime none">First time logging this — set your baseline</div>`}
-      <button class="logbtn" onclick="logSet()">${si+1<nSets?'Log set · next':(session.exIndex+1<session.exercises.length?'Log · next exercise':'Log · finish')} ${I.arrow}</button>
+      <button class="logbtn" onclick="logSet()">${editing?'Update set':(si+1<nSets?'Log set · next':(moreEx?'Log · next exercise':'Log · finish'))} ${editing?I.check:I.arrow}</button>
     </div>
-    ${recap?`<div class="recap">${recap}</div>`:''}
+    ${recapBlock}
     <div style="height:80px"></div>
     ${ex.link?`<button class="watchchip" onclick="openVideo('${esc(ex.link)}','${esc(ex.name.trim())}')">${I.play} Watch technique</button>`:''}
   `);
@@ -631,15 +670,57 @@ function bump(which,delta){
   el.value=(which==='w')?(Math.round(v*2)/2):Math.round(v);
 }
 
+function firstUnloggedSet(exIndex){
+  const ex=session.exercises[exIndex];
+  const done=new Set(session.logs.filter(l=>l.ex===ex.name).map(l=>l.set));
+  for(let i=0;i<ex.sets.length;i++) if(!done.has(i)) return i;
+  return null;
+}
+function allLogged(){ return session.exercises.every((ex,i)=>firstUnloggedSet(i)===null); }
+function gotoSet(idx){ session.setIndex=idx; clearRest(); viewExercise(false); }
+function gotoExercise(idx){
+  session.exIndex=idx;
+  const u=firstUnloggedSet(idx);
+  session.setIndex = (u===null?0:u);
+  clearRest(); closeSheet(); viewExercise(false);
+}
+function openJump(){
+  const items = session.exercises.map((ex,i)=>{
+    const logged = session.logs.filter(l=>l.ex===ex.name).sort((a,b)=>a.set-b.set);
+    const total = ex.sets.length;
+    const st = logged.length>=total?'done':logged.length>0?'partial':'todo';
+    const summary = logged.length? logged.map(l=>`${l.weight||'–'}×${l.reps||'–'}`).join('   ') : `${total} sets · not logged`;
+    const ic = st==='done'?I.check:st==='partial'?I.pencil:I.bolt;
+    return `<button class="optbtn" onclick="gotoExercise(${i})">
+      <div class="oi" style="${st==='done'?'color:var(--hi)':''}">${ic}</div>
+      <div class="ot"><b>${ex.name.trim()}</b><span>${summary}</span></div>
+      <div class="ochev">${I.chevR}</div>
+    </button>`;
+  }).join('');
+  openSheet(`<h4>${session.day} session</h4><p>Tap any exercise to jump in and fix a logged set.</p>
+    <div class="opts" style="max-height:58vh;overflow:auto;margin:0 -4px;padding:0 4px">${items}</div>`);
+}
+
 function logSet(){
   const ex = session.exercises[session.exIndex];
   const si = session.setIndex;
   const w = document.getElementById('w').value.trim();
   const r = document.getElementById('r').value.trim();
+  const wasLogged = session.logs.some(l=>l.ex===ex.name && l.set===si);
   // replace if re-logging same set
   session.logs = session.logs.filter(l=>!(l.ex===ex.name && l.set===si));
   session.logs.push({ex:ex.name, set:si, weight:w, reps:r});
   persist();
+
+  // Editing an already-logged set: save in place, don't march the flow forward.
+  if(wasLogged){
+    toast('Set updated ✓');
+    const u=firstUnloggedSet(session.exIndex);
+    session.setIndex = (u===null?si:u);
+    clearRest();
+    viewExercise(false);
+    return;
+  }
 
   const moreSetsHere = si+1 < ex.sets.length;
   const moreEx = session.exIndex+1 < session.exercises.length;
@@ -713,7 +794,7 @@ function viewDone(){
   const exCount = new Set(logs.map(l=>l.ex)).size;
   clearRest();
   render(`
-    <div class="topbar"><div class="brand"><div class="mark"></div><b>VOLT</b></div></div>
+    <div class="topbar"><div class="brand"><img class="mark" src="./logo-mark.png" alt="Limitless"><b>LIMITLESS</b></div></div>
     <div class="done-wrap">
       <div class="done-badge">${I.check}</div>
       <h2>Session<br>complete</h2>
@@ -723,6 +804,7 @@ function viewDone(){
         <div class="stat"><div class="n">${sets}</div><div class="k">Sets</div></div>
         <div class="stat"><div class="n">${vol?Math.round(vol/100)/10:0}<small>t</small></div><div class="k">Volume</div></div>
       </div>
+      <button class="done-cta" style="margin-bottom:10px;border-color:var(--line2)" onclick="openJump()">${I.pencil} Review &amp; edit sets</button>
       <button class="done-cta" onclick="session=null;viewHome()">Back to home</button>
     </div>
   `);
